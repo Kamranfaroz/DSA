@@ -32,6 +32,11 @@
 - [Reverse a Linked List](linked-lists/reverse-linkedlists.c)
 - [Doubly Linked List](linked-lists/doubly-linked-list.c)
 - [Glued-Linked-List](linked-lists/gl-threads.c)
+- [Singly Linked List](linked-lists/singly-linked-list.c)
+- [Sort a Linked List](linked-lists/sort-linked-list.c)
+- [Concatenate two Linked Lists](linked-lists/concatenate-linked-lists.c)
+- [Second Largest Element in a Linked List](linked-lists/second-largest-element.c)
+- [Second Smallest Element in a Linked List](linked-lists/second-smallest-element.c)
 
 ## Maths
 
@@ -44,6 +49,8 @@
 
 - [Double Ended Queue using array](queues/double-ended-queue-using-array.c)
 - [Circular Queue using array](queues/circular-queue-using-array.c)
+- [Queue using array](queues/queue-using-array.c)
+- [Queue using Linked List](queues/queue-using-linked-list.c)
 
 ## Recursion
 
